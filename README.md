@@ -1,10 +1,15 @@
 # Continuous 3-D Latent Diffusion: CoRe-AE
 
+[![Paper](https://img.shields.io/badge/Paper-CMIG%202027-0b5394)](https://doi.org/10.1016/j.compmedimag.2026.102844)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.compmedimag.2026.102844-blue)](https://doi.org/10.1016/j.compmedimag.2026.102844)
+
 <p align="center"><img src="docs/media/core_ae_both.gif" width="100%" alt="Dense window-based autoencoder vs CoRe-AE at inference"></p>
 
 Code and weights for **CoRe-AE**, a 3-D autoencoder with a continuous coordinate decoder, and for the **latent diffusion priors** trained on it. Full CT 512³ and MRI 256³ volumes are encoded once, generated in latent space, and decoded on one GPU, with no overlapping patches and no blending.
 
-> Y. Mellak, A. De Paepe, D. Visvikis, A. Bousse. *Continuous 3-D Latent Diffusion for Medical Image Generation and Reconstruction.* Preprint, 2026.
+> Y. Mellak, A. De Paepe, D. Visvikis, A. Bousse. [*Continuous 3-D Latent Diffusion for Medical Image Generation and Reconstruction.*](https://doi.org/10.1016/j.compmedimag.2026.102844) **Computerized Medical Imaging and Graphics**, vol. 137, 102844, 2027.
+>
+> 🎉 Accepted in *Computerized Medical Imaging and Graphics*.
 
 | | Dense window-based AE | CoRe-AE (LIIF head) | CoRe-AE (CLIF head) |
 |---|---|---|---|
@@ -142,11 +147,14 @@ pytest tests/        # test_equivalence.py runs only when the original research 
 ## Citation
 
 ```bibtex
-@article{mellak2026continuous,
+@article{mellak2027continuous,
   title   = {Continuous 3-D Latent Diffusion for Medical Image Generation and Reconstruction},
   author  = {Mellak, Youness and De Paepe, Antoine and Visvikis, Dimitris and Bousse, Alexandre},
-  journal = {Preprint},
-  year    = {2026}
+  journal = {Computerized Medical Imaging and Graphics},
+  volume  = {137},
+  pages   = {102844},
+  year    = {2027},
+  doi     = {10.1016/j.compmedimag.2026.102844}
 }
 ```
 
